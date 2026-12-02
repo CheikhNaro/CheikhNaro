@@ -1,6 +1,6 @@
 <div align="center">
 
-# 𝗖𝗵𝗲𝗶𝗸𝗵𝗡𝗮𝗿𝗼
+# Certified_chief
 Développeur web full stack
   
 # 💫 À propos
