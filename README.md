@@ -1,10 +1,10 @@
-<div align="center">
+
 
 # Certified_Chief
 Développeur web full stack
   
 # 💫 À propos
-</div>  
+
 💡 Passionné par le **web moderne** <br>
 🐧 Utilisateur de **Linux** (Fedora btw) <br>
 🎯 Objectif : construire des projets utiles et propres
@@ -22,8 +22,9 @@ Développeur web full stack
   
 # 📊 GitHub Stats
 
-</div>
 
 ![](https://github-readme-stats.shion.dev/api?username=CheikhNaro&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=CheikhNaro&theme=gruvbox&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=CheikhNaro&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+</div>
