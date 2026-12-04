@@ -1,6 +1,6 @@
 
 
-# Certified_Chief
+# certifiedChief
 Développeur web full stack
   
 # 💫 À propos
