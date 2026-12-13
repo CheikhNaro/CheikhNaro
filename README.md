@@ -6,7 +6,7 @@ Développeur web full stack
 # 💫 À propos
 
 💡 Passionné par le **web moderne** <br>
-🐧 Utilisateur de **Linux** (Fedora btw) <br>
+🐧 Utilisateur de **Linux** (Void btw) <br>
 🎯 Objectif : construire des projets utiles et propres
 
 <div align="center">
